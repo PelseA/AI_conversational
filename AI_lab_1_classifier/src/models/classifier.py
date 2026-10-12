@@ -19,7 +19,7 @@ class BertClassifier(nn.Module):
         self.pooling = pooling_layer
         
         # 3. Финальный линейный классификатор 
-        # ruBert-base выдает векторы размерностью 768. Мы переводим их в 7 классов тем новостей.
+        # ruBert-base выдает векторы размерностью 768. Мы переводим их в n классов тем новостей.
         self.fc = nn.Linear(self.bert.config.hidden_size, num_classes)
 
     def forward(self, input_ids, attention_mask):

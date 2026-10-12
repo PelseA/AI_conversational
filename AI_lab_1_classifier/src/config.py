@@ -12,6 +12,8 @@ class Config:
     BATCH_SIZE = 16         # Размер батча (если будет падать по памяти OOM, уменьшить до 8)
     EPOCHS = 3              # Количество эпох обучения
     LEARNING_RATE = 2e-5    # Стандартный шаг обучения для BERT моделей
+
+    NUM_CLASSES = 5         # кол-во классов
     
     # Выбор устройства (видеокарта CUDA, Mac MPS или обычный процессор CPU)
     DEVICE = torch.device("cuda" if torch.cuda.is_available() else 
