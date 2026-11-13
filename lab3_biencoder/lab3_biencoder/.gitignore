@@ -1,0 +1,3 @@
+cache/
+runs/*/final_model/
+runs/doc_vectors.npz
